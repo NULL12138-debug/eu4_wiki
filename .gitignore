@@ -1,0 +1,14 @@
+# ===== 白名单式：默认全排除，只放行 wiki 正文 =====
+*
+!*/
+!*.md
+!.gitignore
+!.gitattributes
+!README.md
+
+# 明确排除非正文目录（!*/ 会让空目录被放行，这里逐条挡回）
+raw/
+images/
+_工作脚本/
+docs/
+.obsidian/
